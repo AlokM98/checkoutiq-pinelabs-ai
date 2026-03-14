@@ -1,0 +1,20 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.8.0
+pydantic-settings>=2.4.0
+httpx>=0.27.0
+python-dotenv>=1.0.0
+
+# CrewAI (requires Python >=3.10,<=3.13 — use Python 3.12 venv)
+crewai>=0.63.0,<1.0.0
+crewai-tools>=0.12.0,<1.0.0
+
+# LLM backends
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0      # LM Studio (OpenAI-compatible)
+langchain-aws>=0.2.0          # AWS Bedrock
+boto3>=1.35.0                 # AWS SDK
+
+# Utils
+python-multipart>=0.0.9
